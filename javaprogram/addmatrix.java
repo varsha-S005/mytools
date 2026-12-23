@@ -1,4 +1,4 @@
-ADDING TWO MATRIX
+//ADDING TWO MATRIX
 
 import java.util.Scanner;
 public class MatrixAddition 

@@ -1,6 +1,4 @@
-PROGRAM 3: Create a Java class called Student with the USN,Name,Branch,Phone details 
-as variables within it. Write a Java program to create N Student objects and print the USN, 
-Name, Branch, and Phone of these objects with suitable headings. 
+//PROGRAM 3: Create a Java class called Student with the USN,Name,Branch,Phone details as variables within it. Write a Java program to create N Student objects and print the USN, Name, Branch, and Phone of these objects with suitable headings. 
  
 import java.util.Scanner; 
  
