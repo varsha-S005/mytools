@@ -17,7 +17,7 @@ LINKED LIST
 
 ---
 
-1. Singly Linked List (SLL)
+**1. Singly Linked List (SLL)**
 
 Definition:
 
@@ -25,7 +25,7 @@ Definition:
 - The last node points to NULL.
 
 
-Structure Declaration:
+**Structure Declaration:**
 
 struct node
 {
@@ -34,30 +34,30 @@ struct node
 };
 
 
-Head Declaration:
-
+**Head Declaration:
+**
 struct node *head = NULL;
 
 
-Creating a New Node:
-
+**Creating a New Node:
+**
 struct node *newnode;
 newnode = (struct node*)malloc(sizeof(struct node));
 
 
-Assigning Values:
+**Assigning Values:**
 
 newnode->data = 10;
 newnode->next = NULL;
 
 
-Connecting First Node:
+**Connecting First Node:**
 
 head = newnode;
 
 
-Last Node:
-
+**Last Node:
+**
 last->next = NULL;
 
 
